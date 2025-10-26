@@ -1,0 +1,267 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+/* Головна сторінка */
+.main {
+    background: #043EC2;
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 80px;
+    position: relative;
+    z-index: 100;
+}
+
+.fit-say {
+    font-weight: 700;
+    font-size: 24px;
+    color: white;
+}
+
+.nav {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 400;
+    transition: opacity 0.3s;
+}
+
+.nav a:hover {
+    opacity: 0.8;
+}
+
+.social-icons-header {
+    display: flex;
+    gap: 15px;
+    margin-left: 30px;
+}
+
+.social-icons-header img {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.social-icons-header img:hover {
+    transform: scale(1.1);
+}
+
+.main-content {
+    text-align: center;
+    color: white;
+    padding: 80px 20px 150px;
+    position: relative;
+    z-index: 10;
+}
+
+.main-content h1, .main-content h2 {
+    font-size: 64px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.main-content p {
+    font-size: 18px;
+    font-weight: 400;
+    max-width: 700px;
+    margin: 0 auto 50px;
+    line-height: 1.6;
+}
+
+.subscribe-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.subscribe-btn {
+    background: #9EFF00;
+    color: #043EC2;
+    padding: 18px 60px;
+    font-size: 20px;
+    font-weight: 700;
+    border-radius: 50px;
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.subscribe-btn:hover {
+    transform: scale(1.05);
+}
+
+.arrow-text {
+    position: absolute;
+    right: -150px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-size: 14px;
+    font-family: 'Pixelify Sans', sans-serif;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.arrow-text::before {
+    content: '';
+    position: absolute;
+    left: -40px;
+    top: 50%;
+    width: 30px;
+    height: 2px;
+    background: white;
+    transform: translateY(-50%);
+}
+
+.arrow-text::after {
+    content: '';
+    position: absolute;
+    left: -42px;
+    top: 50%;
+    width: 8px;
+    height: 8px;
+    border-left: 2px solid white;
+    border-bottom: 2px solid white;
+    transform: translateY(-50%) rotate(135deg);
+}
+
+.owl-bg {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.4;
+    z-index: 1;
+}
+
+/* Що таке ФІТ */
+.what-is-fit {
+    background: white;
+    min-height: 100vh;
+    position: relative;
+    padding: 100px 80px;
+}
+
+.what h1 {
+    font-size: 64px;
+    font-weight: 700;
+    color: #043EC2;
+    text-align: left;
+    margin-bottom: 60px;
+    margin-left: 120px;
+}
+
+.second-text {
+    max-width: 900px;
+    margin: 0 0 100px 120px;
+}
+
+.second-text p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.8;
+    color: #333;
+    text-align: left;
+}
+
+.stats {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    max-width: 600px;
+}
+
+.stat-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.stat-icon {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+}
+
+.stat-content h3 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #043EC2;
+    margin-bottom: 8px;
+}
+
+.stat-content p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #666;
+    line-height: 1.5;
+}
+
+.owl-side {
+    position: absolute;
+    right: 0;
+    bottom: 50px;
+    width: 500px;
+    opacity: 1;
+    z-index: 5;
+}
+
+/* Що на вас чекає */
+.waiting-section {
+    background: white;
+    min-height: 100vh;
+    padding: 100px 80px;
+    text-align: center;
+}
+
+.waiting h1 {
+    font-size: 64px;
+    font-weight: 700;
+    color: #043EC2;
+    margin-bottom: 100px;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.feature-card {
+    background: #F5F5F5;
+    border-radius: 20px;
+    padding: 50px 40px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.feature-card h3 {
+    font-size: 24px;
+}
